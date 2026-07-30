@@ -1,7 +1,7 @@
 # Personal Infrastructure & Homelab Server Setup
 
 ## 📌 Project Overview
-A custom, self-hosted Linux server built on legacy/repurposed hardware to practice Linux administration, local networking, containerized deployments, and system security.
+My custom, self-hosted Linux server built on legacy/repurposed hardware to practice Linux administration, local networking, containerised deployments, and system security.
 
 ## 📐 Network Architecture
 - **Host Gateway:** Windows 11 (Wi-Fi Bridge) - `192.168.137.1`
