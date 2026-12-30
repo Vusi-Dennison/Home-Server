@@ -1,17 +1,17 @@
-# Personal Infrastructure & Homelab Server Setup
+# Home Lab VMs (VMware Workstation Pro)
 
-homelab/
-├── README.md              ← the most important file, see below
-├── docs/
-│   ├── architecture.md    ← the diagram above, written up + why you chose each tool
-│   └── troubleshooting.md ← real problems you hit and how you solved them
-├── pihole/
-│   └── docker-compose.yml
-├── caddy/
-│   ├── docker-compose.yml
-│   └── Caddyfile
-├── uptime-kuma/
-│   └── docker-compose.yml
-└── .github/
-    └── workflows/
-        └── lint.yml        ← GitHub Actions running docker-compose validation
+## Ubuntu Server (2 GB RAM, 2 CPU, 25 GB, NAT)
+- [ ] Install from ISO with OpenSSH server
+- [ ] `sudo apt update && sudo apt upgrade -y`
+- [ ] `sudo apt install docker.io -y`
+- [ ] `sudo docker run hello-world`
+- [ ] Take a snapshot
+
+## Windows Server 2025 (4 GB RAM, 2 CPU, 60 GB, NAT)
+- [ ] Install Standard Evaluation (Desktop Experience)
+- [ ] Set computer name and run Windows Update
+- [ ] Add the IIS role
+- [ ] Open http://localhost
+- [ ] Take a snapshot
+
+## Problems and fixes
