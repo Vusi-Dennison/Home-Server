@@ -1,8 +1,8 @@
 # Home Lab VMs (VMware Workstation Pro)
 
 ## Ubuntu Server (2 GB RAM, 2 CPU, 25 GB, NAT)
-- [ ] Install from ISO with OpenSSH server
-- [ ] `sudo apt update && sudo apt upgrade -y`
+- [*] Install from ISO with OpenSSH server
+- [*] `sudo apt update && sudo apt upgrade -y`
 - [ ] `sudo apt install docker.io -y`
 - [ ] `sudo docker run hello-world`
 - [ ] Take a snapshot
